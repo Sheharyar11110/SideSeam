@@ -159,12 +159,8 @@ It appears in the shop, in search and in the fitting room. Photo IDs start with 
 
 Run `npm run build` and publish `dist/` at the root of a domain. Configure the host to serve `index.html` for any path that doesn't match a file, so that links such as `/product/terracotta-bomber` open directly.
 
-## Before you launch
-
-Sideseam is a demo store. Its products, orders and accounts are sample data, and checkout takes no payment. To trade for real, connect your own accounts, orders and payment provider.
-
-Photos come from [Unsplash](https://unsplash.com) and [Pexels](https://www.pexels.com). Some show third-party brands or identifiable people, so review or replace them before commercial use.
-
 ## Credits
 
 Bodies, skins, hair, shoes, the cap, the fedora and the glasses frames come from the [MakeHuman community](http://www.makehumancommunity.org), released under CC0. Clothes, bags and jewellery were generated for this project. See [`tools/models`](tools/models/README.md) for details.
+
+Photos come from [Unsplash](https://unsplash.com) and [Pexels](https://www.pexels.com). Some show third-party brands or identifiable people, so review or replace them before commercial use.
